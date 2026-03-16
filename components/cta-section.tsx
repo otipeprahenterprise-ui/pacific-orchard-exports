@@ -57,7 +57,7 @@ export function CTASection() {
               asChild
               size="lg"
               variant="outline"
-              className="border-secondary-foreground/30 text-secondary-foreground hover:bg-secondary-foreground/10 text-base px-8"
+              className="border-secondary-foreground/30 text-secondary-foreground bg-secondary-foreground/10 text-base px-8"
             >
               <a href="tel:+1234567890">
                 <Phone className="mr-2 h-5 w-5" />

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Menu, X, Apple } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -18,6 +19,10 @@ const navLinks = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
+  const pathname = usePathname()
+
+  const isHome = pathname === "/"
+  const isWhiteTextHeader = isHome && !isScrolled
 
   useEffect(() => {
     const handleScroll = () => {
@@ -31,7 +36,7 @@ export function Navbar() {
     <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled
+        isScrolled || !isHome
           ? "bg-card/95 backdrop-blur-md shadow-sm"
           : "bg-transparent"
       )}
@@ -43,10 +48,16 @@ export function Navbar() {
               <Apple className="h-6 w-6 text-primary-foreground" />
             </div>
             <div className="flex flex-col">
-              <span className="font-serif text-lg font-bold text-foreground leading-tight">
+              <span className={cn(
+                "font-serif text-lg font-bold leading-tight",
+                isWhiteTextHeader ? "text-white" : "text-foreground"
+              )}>
                 Pacific Orchard
               </span>
-              <span className="text-xs text-muted-foreground tracking-wide">
+              <span className={cn(
+                "text-xs tracking-wide",
+                isWhiteTextHeader ? "text-white/80" : "text-muted-foreground"
+              )}>
                 EXPORTS
               </span>
             </div>
@@ -58,7 +69,12 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                className={cn(
+                  "text-sm transition-colors",
+                  !isWhiteTextHeader
+                    ? "font-medium text-foreground/80 hover:text-primary"
+                    : "font-bold text-white hover:text-white/80"
+                )}
               >
                 {link.label}
               </Link>
@@ -74,7 +90,10 @@ export function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-foreground"
+            className={cn(
+              "lg:hidden p-2",
+              isWhiteTextHeader ? "text-white" : "text-foreground"
+            )}
             aria-label="Toggle menu"
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
