@@ -19,22 +19,22 @@ const contactInfo = [
   {
     icon: Phone,
     title: "Call Us",
-    details: "+1 (234) 567-890",
+    details: "+1 (516) 859-5438",
     description: "Monday to Friday, 9am - 6pm EST",
-    href: "tel:+1234567890",
+    href: "tel:+15168595438",
   },
   {
     icon: MessageSquare,
     title: "WhatsApp",
-    details: "+1 (234) 567-890",
+    details: "+1 (516) 859-5438",
     description: "Quick responses for urgent inquiries",
-    href: "https://wa.me/1234567890",
+    href: "https://wa.me/15168595438",
   },
   {
     icon: MapPin,
     title: "Office",
-    details: "Seattle, Washington, USA",
-    description: "Headquarters location",
+    details: "5310 E M Street, Tacoma WA, 98404",
+    description: "USA Seattle Headquarters",
     href: null,
   },
 ]
@@ -148,7 +148,7 @@ export default function ContactPage() {
               </p>
             </div>
             <a
-              href="https://wa.me/1234567890?text=Hello%2C%20I%27m%20interested%20in%20Pacific%20Orchard%20Exports"
+              href="https://wa.me/15168595438?text=Hello%2C%20I%27m%20interested%20in%20Pacific%20Orchard%20Exports"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-card text-card-foreground px-6 py-3 rounded-lg font-medium hover:bg-card/90 transition-colors"

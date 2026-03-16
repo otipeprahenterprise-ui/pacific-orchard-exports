@@ -73,16 +73,16 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+15168595438"
                   className="text-sm text-background/70 hover:text-background transition-colors"
                 >
-                  +1 (234) 567-890
+                  +1 (516) 859-5438
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                 <span className="text-sm text-background/70">
-                  Seattle, WA, USA
+                  5310 E M Street, Tacoma WA, 98404, USA Seattle
                 </span>
               </li>
             </ul>
@@ -107,7 +107,7 @@ export function Footer() {
             </div>
             <div className="mt-6">
               <a
-                href="https://wa.me/1234567890"
+                href="https://wa.me/15168595438"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-sm bg-secondary text-secondary-foreground px-4 py-2 rounded-full hover:bg-secondary/90 transition-colors"
