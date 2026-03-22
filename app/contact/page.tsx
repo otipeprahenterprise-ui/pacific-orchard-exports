@@ -4,17 +4,17 @@ import { ContactForm } from "@/components/contact-form"
 import { Mail, Phone, MapPin, Clock, MessageSquare } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Contact Us | Pacific Orchard Exports",
-  description: "Get in touch with Pacific Orchard Exports for wholesale inquiries, pricing requests, and partnership opportunities.",
+  title: "Contact Us | Eshcol Valley Orchards Exports",
+  description: "Get in touch with Eshcol Valley Orchards Exports for wholesale inquiries, pricing requests, and partnership opportunities.",
 }
 
 const contactInfo = [
   {
     icon: Mail,
     title: "Email Us",
-    details: "info@pacificorchard.com",
+    details: "info@evoexports.com",
     description: "For general inquiries and documentation",
-    href: "mailto:info@pacificorchard.com",
+    href: "mailto:info@evoexports.com",
   },
   {
     icon: Phone,

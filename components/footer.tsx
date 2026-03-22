@@ -28,7 +28,7 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg font-bold leading-tight">
-                  Pacific Orchard
+                  Eshcol Valley Orchards
                 </span>
                 <span className="text-xs text-background/60 tracking-wide">
                   EXPORTS
@@ -64,10 +64,10 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                 <a
-                  href="mailto:info@pacificorchard.com"
+                  href="mailto:info@evoexports.com"
                   className="text-sm text-background/70 hover:text-background transition-colors"
                 >
-                  info@pacificorchard.com
+                  info@evoexports.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -124,7 +124,7 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-background/10">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-sm text-background/60">
-              &copy; {new Date().getFullYear()} Pacific Orchard Exports. All rights reserved.
+              &copy; {new Date().getFullYear()} Eshcol Valley Orchards Exports. All rights reserved.
             </p>
             <div className="flex gap-6">
               <Link href="/privacy" className="text-sm text-background/60 hover:text-background transition-colors">

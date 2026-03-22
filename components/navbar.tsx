@@ -52,7 +52,7 @@ export function Navbar() {
                 "font-serif text-lg font-bold leading-tight",
                 isWhiteTextHeader ? "text-white" : "text-foreground"
               )}>
-                Pacific Orchard
+                Eshcol Valley Orchards
               </span>
               <span className={cn(
                 "text-xs tracking-wide",

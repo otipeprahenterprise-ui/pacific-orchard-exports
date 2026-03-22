@@ -3,8 +3,8 @@ import Image from "next/image"
 import { Award, Eye, Heart, Shield, MapPin } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "About Us | Pacific Orchard Exports",
-  description: "Learn about Pacific Orchard Exports, a U.S.–Ghana agricultural trade company specializing in premium apple exports from USA to West Africa.",
+  title: "About Us | Eshcol Valley Orchards Exports",
+  description: "Learn about Eshcol Valley Orchards Exports, a U.S.–Ghana agricultural trade company specializing in premium apple exports from USA to West Africa.",
 }
 
 const values = [
@@ -54,7 +54,7 @@ export default function AboutPage() {
                 Who We Are
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6 text-pretty">
-                Pacific Orchard Exports is a U.S.–Ghana agricultural trade company specializing in premium apple exports from USA.
+                Eshcol Valley Orchards Exports is a U.S.–Ghana agricultural trade company specializing in premium apple exports from USA.
               </p>
               <p className="text-muted-foreground leading-relaxed text-pretty">
                 We partner with leading USA growers to supply Ghanaian wholesalers, supermarkets, and hospitality businesses with consistent, high-quality produce. Our deep understanding of both American agriculture and West African markets positions us as the ideal bridge for premium produce trade.
@@ -63,7 +63,7 @@ export default function AboutPage() {
             <div className="relative aspect-square lg:aspect-[4/3] rounded-2xl overflow-hidden">
               <Image
                 src="/images/about-team.jpg"
-                alt="Pacific Orchard Exports team"
+                alt="Eshcol Valley Orchards Exports team"
                 fill
                 className="object-cover"
               />
@@ -80,7 +80,7 @@ export default function AboutPage() {
               Our Values
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto text-pretty">
-              The principles that guide everything we do at Pacific Orchard Exports
+              The principles that guide everything we do at Eshcol Valley Orchards Exports
             </p>
           </div>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
               Building Long-Term Partnerships
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8 text-pretty">
-              At Pacific Orchard Exports, we believe in building lasting relationships with both our suppliers and customers. Our commitment to quality, reliability, and transparent business practices has made us a trusted partner for businesses across Ghana.
+              At Eshcol Valley Orchards Exports, we believe in building lasting relationships with both our suppliers and customers. Our commitment to quality, reliability, and transparent business practices has made us a trusted partner for businesses across Ghana.
             </p>
             <div className="grid sm:grid-cols-3 gap-8">
               <div className="p-6">

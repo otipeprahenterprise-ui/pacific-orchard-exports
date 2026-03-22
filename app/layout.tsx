@@ -18,7 +18,7 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Pacific Orchard Exports | Premium USA Apples to Ghana',
+  title: 'Eshcol Valley Orchards Exports | Premium USA Apples to Ghana',
   description: 'Exporting premium U.S. apples to Ghana with reliable cold-chain logistics, USDA certification, and full export documentation.',
   keywords: ['apple exports', 'USA apples', 'Ghana imports', 'agricultural trade', 'USDA certified', 'cold chain logistics'],
   generator: 'v0.app',
