@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight, Leaf, ClipboardCheck, FileText, Thermometer, Ship, FileSearch, Truck } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Export Process | Pacific Orchard Exports",
+  title: "Export Process | Eshcol Valley Orchards Exports",
   description: "Learn about our comprehensive export process from sourcing premium USA apples to final delivery in Ghana with full cold-chain compliance.",
 }
 

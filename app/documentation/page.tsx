@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight, FileText, FileCheck, ClipboardList, Receipt, ScrollText, Plane, Building2, CheckCircle2 } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Documentation | Pacific Orchard Exports",
+  title: "Documentation | Eshcol Valley Orchards Exports",
   description: "Complete export documentation checklist including USDA Phytosanitary Certificate, Certificate of Origin, and Ghana FDA coordination.",
 }
 
@@ -130,7 +130,7 @@ export default function DocumentationPage() {
                 We Handle Everything
               </h2>
               <p className="text-background/80 text-lg leading-relaxed mb-8 text-pretty">
-                {"Don't worry about navigating complex export regulations. Pacific Orchard Exports manages the entire documentation process, from obtaining phytosanitary certificates to coordinating with Ghanaian import authorities."}
+                {"Don't worry about navigating complex export regulations. Eshcol Valley Orchards Exports manages the entire documentation process, from obtaining phytosanitary certificates to coordinating with Ghanaian import authorities."}
               </p>
               <p className="text-background/70 leading-relaxed text-pretty">
                 Our experienced compliance team ensures all paperwork is accurate, complete, and submitted on time. We maintain direct relationships with USDA APHIS, Ghana FDA, and PPRSD to expedite the clearance process.
